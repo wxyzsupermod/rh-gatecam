@@ -1,0 +1,16 @@
+{
+  "name": "GateCam for RotorHazard (Development Alpha)",
+  "version": "0.1.4-alpha.1",
+  "dependencies": [
+    "requests>=2.28"
+  ],
+  "description": "Experimental SlapRF-derived camera integration for RotorHazard lap verification and recovery. Development testing only.",
+  "required_rhapi_version": "1.13",
+  "domain": "rh_gatecam",
+  "documentation_uri": "https://github.com/wxyzsupermod/rh-gatecam#readme",
+  "author": "wxyzsupermod",
+  "author_uri": "https://github.com/wxyzsupermod",
+  "license": "GPL-3.0-only",
+  "license_uri": "https://github.com/wxyzsupermod/rh-gatecam/blob/main/LICENSE",
+  "zip_filename": "rh_gatecam.zip"
+}
